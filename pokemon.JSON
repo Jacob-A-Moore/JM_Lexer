@@ -1,0 +1,95 @@
+{
+  "trainer": {
+    "name": "Jacob \"The Rustacean\"",
+    "region": "Kanto",
+    "badges": 8,
+    "isChampion": true,
+    "rival": null
+  },
+
+  "party": [
+    {
+      "id": 25,
+      "name": "Pikachu",
+      "type": ["Electric"],
+      "level": 42,
+      "stats": {
+        "hp": 120,
+        "attack": 55,
+        "defense": 40,
+        "speed": 110
+      },
+      "moves": [
+        { "name": "Thunderbolt", "power": 90, "accuracy": 100 },
+        { "name": "Quick Attack", "power": 40, "accuracy": 100 },
+        { "name": "Iron Tail", "power": 100, "accuracy": 75 },
+        { "name": "Volt Tackle", "power": 120, "accuracy": 100 }
+      ],
+      "shiny": false
+    },
+
+    {
+      "id": 6,
+      "name": "Charizard",
+      "type": ["Fire", "Flying"],
+      "level": 50,
+      "stats": {
+        "hp": 156,
+        "attack": 84,
+        "defense": 78,
+        "speed": 100
+      },
+      "moves": [
+        { "name": "Flamethrower", "power": 90, "accuracy": 100 },
+        { "name": "Fly", "power": 90, "accuracy": 95 },
+        { "name": "Dragon Claw", "power": 80, "accuracy": 100 },
+        { "name": "Slash", "power": 70, "accuracy": 100 }
+      ],
+      "megaEvolution": {
+        "available": true,
+        "form": "Mega Charizard X"
+      },
+      "shiny": true
+    }
+  ],
+
+  "pokedex": {
+    "seen": 151,
+    "caught": 143,
+    "completionRate": 94.7
+  },
+
+  "inventory": {
+    "pokeballs": {
+      "pokeBall": 12,
+      "greatBall": 7,
+      "ultraBall": 3,
+      "masterBall": 1
+    },
+    "items": [
+      "Potion",
+      "Super Potion",
+      "Full Restore",
+      "Rare Candy"
+    ],
+    "berries": []
+  },
+
+  "gymLeadersDefeated": [
+    "Brock",
+    "Misty",
+    "Lt. Surge",
+    "Erika",
+    "Koga",
+    "Sabrina",
+    "Blaine",
+    "Giovanni"
+  ],
+
+  "settings": {
+    "difficulty": "Hard",
+    "nuzlockeMode": false,
+    "randomizerSeed": 938475,
+    "emptyObjectTest": {}
+  }
+}
