@@ -41,7 +41,7 @@ int main()
             case ':':
                 tokens.emplace_back(Token::TokenType::COLON, std::string(1, json[i]));
                 break;
-
+                
             case ',':
                 tokens.emplace_back(Token::TokenType::COMMA, std::string(1, json[i]));
                 break;
